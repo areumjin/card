@@ -191,3 +191,19 @@ main { flex: 1; }
   .hg-nums dt { font-size: 48px; }
   .hg-names { max-width: 900px; }
 }
+
+/* ── 와일드플로우 상세 ── */
+.wf figure { margin: 0; }
+.wf figcaption { font-size: 13px; color: #888; margin-top: 8px; }
+.wf-two { display: grid; gap: 28px; border-top: 1px solid #111; padding-top: 20px; }
+.wf-text { line-height: 1.75; }
+.wf-text b { font-weight: 600; }
+.wf-logo { border-top: 1px solid #111; padding: 32px 0; }
+.wf-logo img { max-width: 720px; margin: 0 auto; }
+.wf-stack { display: grid; gap: 40px; margin-top: 24px; }
+.wf-color { display: grid; gap: 32px; border-top: 1px solid #111; padding-top: 24px; }
+.wf-type { margin-top: 40px; }
+@media (min-width: 760px) {
+  .wf-two { grid-template-columns: 1fr 1fr; gap: 56px; align-items: start; }
+  .wf-color { grid-template-columns: 1.6fr 1fr; align-items: start; }
+}
