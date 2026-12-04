@@ -207,3 +207,17 @@ main { flex: 1; }
   .wf-two { grid-template-columns: 1fr 1fr; gap: 56px; align-items: start; }
   .wf-color { grid-template-columns: 1.6fr 1fr; align-items: start; }
 }
+
+/* ── 노션 템플릿 상세 ── */
+.nt-keys { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
+.nt-keys li { padding: 6px 14px; border: 1px solid #111; border-radius: 999px; font-size: 14px; }
+.nt-pages { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; background: #f4f4f4; padding: 16px; }
+.nt-pages img { border-radius: 6px; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+.nt-panel { background: #f4f4f4; padding: 16px; }
+.nt-panel img { margin: 0 auto; }
+.nt-sets { margin-top: 12px; }
+.nt-sets img { max-width: 560px; }
+@media (min-width: 760px) {
+  .nt-pages { grid-template-columns: repeat(4, 1fr); padding: 40px; gap: 20px; }
+  .nt-panel { padding: 40px; }
+}
