@@ -29,19 +29,108 @@
           </div>
           <span class="yr">2026</span>
         </div>
-        <div class="slot thumb" data-size="썸네일 1284 × 783">
-          <img src="img/wishbud/thumb.webp" alt="wishbud" onerror="this.parentNode.classList.add('empty')">
+        <div class="thumb" data-drop>
+          <img src="img/wishbud/thumb.webp" alt="wishbud" onerror="this.closest('[data-drop]').remove()">
+        </div>
+        <span class="more">See Project…</span>
+      </a>
+    </li>
+    <li>
+      <a href="hangul.html">
+        <div class="head">
+          <span class="no">02</span>
+          <div>
+            <p class="tt">무지개행성 구조대작전</p>
+            <p class="cr">Team lead · Web, Booth</p>
+          </div>
+          <span class="yr">2026</span>
+        </div>
+        <div class="thumb" data-drop>
+          <img src="img/hangul/thumb.webp" alt="무지개행성 구조대작전" onerror="this.closest('[data-drop]').remove()">
+        </div>
+        <span class="more">See Project…</span>
+      </a>
+    </li>
+    <li>
+      <a href="wildflow.html">
+        <div class="head">
+          <span class="no">03</span>
+          <div>
+            <p class="tt">와일드플로우</p>
+            <p class="cr">Design · Branding</p>
+          </div>
+          <span class="yr">2026</span>
+        </div>
+        <div class="thumb" data-drop>
+          <img src="img/wildflow/thumb.webp" alt="와일드플로우" onerror="this.closest('[data-drop]').remove()">
+        </div>
+        <span class="more">See Project…</span>
+      </a>
+    </li>
+    <li>
+      <a href="notion.html">
+        <div class="head">
+          <span class="no">04</span>
+          <div>
+            <p class="tt">노션 루틴 템플릿</p>
+            <p class="cr">Personal · Template, Crowdfunding</p>
+          </div>
+          <span class="yr">2025</span>
+        </div>
+        <div class="thumb" data-drop>
+          <img src="img/notion/thumb.webp" alt="노션 루틴 템플릿" onerror="this.closest('[data-drop]').remove()">
+        </div>
+        <span class="more">See Project…</span>
+      </a>
+    </li>
+    <li>
+      <a href="blop.html">
+        <div class="head">
+          <span class="no">05</span>
+          <div>
+            <p class="tt">Blop</p>
+            <p class="cr">Team lead · Service</p>
+          </div>
+          <span class="yr">2025</span>
+        </div>
+        <div class="thumb" data-drop>
+          <img src="img/blop/thumb.webp" alt="Blop" onerror="this.closest('[data-drop]').remove()">
+        </div>
+        <span class="more">See Project…</span>
+      </a>
+    </li>
+    <li>
+      <a href="blt.html">
+        <div class="head">
+          <span class="no">06</span>
+          <div>
+            <p class="tt">Bus Light Tower</p>
+            <p class="cr">Product · Competition</p>
+          </div>
+          <span class="yr">2024</span>
+        </div>
+        <div class="thumb" data-drop>
+          <img src="img/blt/thumb.webp" alt="Bus Light Tower" onerror="this.closest('[data-drop]').remove()">
         </div>
         <span class="more">See Project…</span>
       </a>
     </li>
   </ol>
+
+  <!-- 전시 기간에만 보이는 체험 링크. ?from=card → Station은 안 움직이고 '명함'으로 따로 집계 -->
+  <a class="try" id="try" href="https://wishbud.vercel.app/exhibit?from=card" target="_blank" rel="noopener" hidden>
+    <span><b>wishbud 체험하기</b><small>1분 · 저장해 둔 콘텐츠로 해보는 짧은 체험</small></span>
+    <span class="arr">→</span>
+  </a>
 </main>
 
 <footer><div class="wrap">
   <span>Korea.</span>
   <span>© Areum Jin</span>
 </div></footer>
-
+<script>
+  // DDP 전시 마지막 날(2026-12-05) 밤까지만 보임
+  if (Date.now() < Date.parse('2026-12-05T23:59:59+09:00')) document.getElementById('try').hidden = false;
+</script>
 </body>
 </html>

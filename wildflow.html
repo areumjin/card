@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>와일드플로우 — Areum Jin</title>
+<meta name="description" content="웰니스 브랜드 &#x27;와일드플로우&#x27;(모고이레)의 브랜드 아이덴티티 작업입니다. 기업 자료와 사례를 검토해 초기 시안 3종을 제안하고, 10회의 미팅으로 콘셉트를 다시 맞춰 가며 브랜드를 정리했습니다.">
+<meta property="og:title" content="와일드플로우 — Areum Jin">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header><div class="wrap">
+  <h1><a href="./">Areum Jin</a></h1>
+  <nav><a href="information.html">Information</a></nav>
+</div></header>
+
+<main>
+  <div class="bleed" data-drop>
+    <picture style="display:block">
+      <source media="(min-width: 760px)" srcset="img/wildflow/cover.webp">
+      <img src="img/wildflow/cover-m.webp" alt="와일드플로우" onerror="this.closest('picture').querySelector('source').remove(); this.onerror=function(){this.closest('[data-drop]').remove()}; this.src='img/wildflow/cover.webp'">
+    </picture>
+  </div>
+
+  <div class="wrap">
+    <div class="meta">
+      <h2>와일드플로우<span>Wildflow Branding</span></h2>
+      <div class="side">
+        <p class="desc">웰니스 브랜드 &#x27;와일드플로우&#x27;(모고이레)의 브랜드 아이덴티티 작업입니다. 기업 자료와 사례를 검토해 초기 시안 3종을 제안하고, 10회의 미팅으로 콘셉트를 다시 맞춰 가며 브랜드를 정리했습니다.</p>
+        <ul class="facts">
+            <li>로고, 컬러, 서체, 그래픽과 브랜드 키워드·카피 제작</li>
+            <li>브랜딩 가이드 1차(5개 항목) 제작</li>
+            <li>2026 SSC 팀 매칭 성과발표회 우수상, 이후 패키지 디자인으로 협업 연장</li>
+        </ul>
+        <dl>
+          <div><dt>Period</dt><dd>2026.07 – 09</dd></div>
+          <div><dt>Category</dt><dd>Brand Identity</dd></div>
+          <div><dt>Credit</dt><dd>디자인 담당 · SSC 팀 매칭</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- 상세 이미지: img/wildflow/01.webp, 02.webp … 를 넣으면 순서대로 나옴 (1920 × 자유 높이) -->
+  <div class="bleed details" id="details"></div>
+
+  <div class="wrap">
+    <div class="back">
+      <a href="./">← Index</a>
+      <a href="#">Top ↑</a>
+    </div>
+  </div>
+</main>
+
+<footer><div class="wrap">
+  <span>Korea.</span>
+  <span>© Areum Jin</span>
+</div></footer>
+<script>
+  const box = document.getElementById('details');
+  for (let i = 1; i <= 12; i++) {
+    const img = new Image();
+    img.alt = '와일드플로우 ' + i;
+    img.loading = 'lazy';
+    img.onerror = () => img.remove();
+    img.src = 'img/wildflow/' + String(i).padStart(2, '0') + '.webp';
+    box.appendChild(img);
+  }
+</script>
+</body>
+</html>

@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Blop — Areum Jin</title>
+<meta name="description" content="블록을 조합해 프롬프트를 만드는 프롬프트 시각화 서비스입니다. 서비스를 기획·개발하고 특허를 출원했습니다.">
+<meta property="og:title" content="Blop — Areum Jin">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header><div class="wrap">
+  <h1><a href="./">Areum Jin</a></h1>
+  <nav><a href="information.html">Information</a></nav>
+</div></header>
+
+<main>
+  <div class="bleed" data-drop>
+    <picture style="display:block">
+      <source media="(min-width: 760px)" srcset="img/blop/cover.webp">
+      <img src="img/blop/cover-m.webp" alt="Blop" onerror="this.closest('picture').querySelector('source').remove(); this.onerror=function(){this.closest('[data-drop]').remove()}; this.src='img/blop/cover.webp'">
+    </picture>
+  </div>
+
+  <div class="wrap">
+    <div class="meta">
+      <h2>Blop<span>Prompt Visualization</span></h2>
+      <div class="side">
+        <p class="desc">블록을 조합해 프롬프트를 만드는 프롬프트 시각화 서비스입니다. 서비스를 기획·개발하고 특허를 출원했습니다.</p>
+        <ul class="facts">
+            <li>특허 출원 「프롬프트 시각화 방법 및 이를 지원하는 전자 장치」 (2025.12, 공동 출원)</li>
+            <li>고려대 소프트웨어 창업학회 NEXT 데모데이, 서울형 R&amp;D 성과공유회 참가</li>
+        </ul>
+        <dl>
+          <div><dt>Period</dt><dd>2025</dd></div>
+          <div><dt>Category</dt><dd>Service · UX/UI</dd></div>
+          <div><dt>Credit</dt><dd>팀장 (2인 팀)</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+
+  <section class="bp wrap">
+
+    <!-- 1. 콘셉트: CUI → GUI 처럼, 프롬프트도 CUP → GUP -->
+    <div class="bp-block">
+      <p class="bp-label">Concept</p>
+      <h3 class="bp-title">글자로 쓰던 인터페이스가 그림이 된 것처럼,<br>프롬프트도 블록으로.</h3>
+      <div class="bp-shift">
+        <div class="bp-row">
+          <span class="bp-k">Interface</span>
+          <div class="bp-cell"><b>CUI</b><small>문자 사용자 인터페이스</small></div>
+          <span class="bp-arrow">→</span>
+          <div class="bp-cell"><b>GUI</b><small>그래픽 사용자 인터페이스</small></div>
+        </div>
+        <div class="bp-row on">
+          <span class="bp-k">Prompt</span>
+          <div class="bp-cell"><b>CUP</b><small>문자 사용자 프롬프트</small></div>
+          <span class="bp-arrow">→</span>
+          <div class="bp-cell"><b>GUP</b><small>그래픽 사용자 프롬프트</small></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2. 서비스 구조: 입력 → 출력 → 검증 -->
+    <div class="bp-block">
+      <p class="bp-label">Service</p>
+      <h3 class="bp-title">입력부터 검증까지, 세 단계에서 프롬프트를 돕습니다.</h3>
+      <ol class="bp-steps">
+        <li>
+          <span class="bp-no">01 입력</span>
+          <svg class="bp-wire" viewBox="0 0 240 150" aria-hidden="true">
+            <rect x="1" y="1" width="238" height="148" rx="6"/>
+            <g class="f"><rect x="12" y="14" width="46" height="12" rx="3"/></g>
+            <rect x="12" y="32" width="46" height="9" rx="2"/><rect x="12" y="46" width="46" height="9" rx="2"/><rect x="12" y="60" width="46" height="9" rx="2"/><rect x="12" y="74" width="46" height="9" rx="2"/><rect x="12" y="88" width="46" height="9" rx="2"/>
+            <rect x="70" y="14" width="156" height="34" rx="4"/><rect x="70" y="56" width="156" height="34" rx="4"/><rect x="70" y="98" width="156" height="34" rx="4"/>
+            <circle class="f" cx="110" cy="31" r="7"/>
+          </svg>
+          <p class="bp-problem">무엇을 어떻게 물어야 할지 몰라 감으로 입력하던 질문을</p>
+          <p class="bp-solve"><b>프롬프트 보완</b>원문 질문을 분석해 빠진 조건·역할·출력 형식을 추천하고 채워, 질문의 품질을 구조적으로 높입니다.</p>
+        </li>
+        <li>
+          <span class="bp-no">02 출력</span>
+          <svg class="bp-wire" viewBox="0 0 240 150" aria-hidden="true">
+            <rect x="1" y="1" width="238" height="148" rx="6"/>
+            <rect class="f" x="12" y="14" width="140" height="122" rx="4"/>
+            <rect x="162" y="14" width="66" height="26" rx="3"/><rect x="162" y="46" width="66" height="26" rx="3"/><rect x="162" y="78" width="66" height="26" rx="3"/><rect x="162" y="110" width="66" height="26" rx="3"/>
+          </svg>
+          <p class="bp-problem">운에 맡기던 AI 출력과 반복 수정을</p>
+          <p class="bp-solve"><b>시각적 구조화</b>목적에 맞춰 질문 구조를 블록으로 설계하고 출력 형식을 미리 정해, 다시 고치는 횟수를 줄입니다.</p>
+        </li>
+        <li>
+          <span class="bp-no">03 검증</span>
+          <svg class="bp-wire" viewBox="0 0 240 150" aria-hidden="true">
+            <rect x="1" y="1" width="238" height="148" rx="6"/>
+            <rect x="12" y="14" width="140" height="122" rx="4"/>
+            <rect class="f" x="162" y="14" width="66" height="26" rx="3"/><rect class="f" x="162" y="46" width="66" height="26" rx="3"/><rect class="f" x="162" y="78" width="66" height="26" rx="3"/><rect class="f" x="162" y="110" width="66" height="26" rx="3"/>
+            <rect x="24" y="28" width="80" height="6" rx="3" class="t"/><rect x="24" y="42" width="110" height="5" rx="2.5" class="t"/><rect x="24" y="53" width="96" height="5" rx="2.5" class="t"/>
+          </svg>
+          <p class="bp-problem">믿어도 되는지 판단할 기준이 없던 AI 결과를</p>
+          <p class="bp-solve"><b>프롬프트 해석</b>해석 과정과 답변의 근거를 보여 주고, 같은 프롬프트를 다른 AI로 교차 검증해 신뢰도를 가늠하게 합니다.</p>
+        </li>
+      </ol>
+      <dl class="bp-bm">
+        <div><dt>SaaS 구독</dt><dd>개인·실무 사용자 월 구독</dd></div>
+        <div><dt>템플릿 마켓</dt><dd>템플릿 판매 수수료</dd></div>
+        <div><dt>B2B 라이선스</dt><dd>기업·기관 도입</dd></div>
+      </dl>
+    </div>
+
+    <!-- 3. 화면 시안 -->
+    <div class="bp-block">
+      <p class="bp-label">Screen</p>
+      <figure class="bp-shot"><img src="img/blop/ui.webp" alt="Blop 화면 시안 — 왼쪽 블록 목록, 가운데 프롬프트 작성 영역, 오른쪽 결과 패널" loading="lazy"></figure>
+    </div>
+  </section>
+
+  <!-- 상세 이미지: img/blop/01.webp, 02.webp … 를 넣으면 순서대로 나옴 (1920 × 자유 높이) -->
+  <div class="bleed details" id="details"></div>
+
+  <div class="wrap">
+    <div class="back">
+      <a href="./">← Index</a>
+      <a href="#">Top ↑</a>
+    </div>
+  </div>
+</main>
+
+<footer><div class="wrap">
+  <span>Korea.</span>
+  <span>© Areum Jin</span>
+</div></footer>
+<script>
+  const box = document.getElementById('details');
+  for (let i = 1; i <= 12; i++) {
+    const img = new Image();
+    img.alt = 'Blop ' + i;
+    img.loading = 'lazy';
+    img.onerror = () => img.remove();
+    img.src = 'img/blop/' + String(i).padStart(2, '0') + '.webp';
+    box.appendChild(img);
+  }
+</script>
+</body>
+</html>
