@@ -221,3 +221,12 @@ main { flex: 1; }
   .nt-pages { grid-template-columns: repeat(4, 1fr); padding: 40px; gap: 20px; }
   .nt-panel { padding: 40px; }
 }
+
+/* 작품 설명 영역 간격 (모든 프로젝트) */
+.meta { gap: 40px; }
+.meta .side { display: flex; flex-direction: column; gap: 36px; }
+.meta .desc { line-height: 1.8; }
+.facts li { margin-top: 0; line-height: 1.6; }
+.facts li + li { margin-top: 12px; }
+.meta dl div { padding: 12px 0; }
+@media (min-width: 760px) { .meta .side { gap: 44px; } }
